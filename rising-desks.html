@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+    <title>Rising Desks - Standing Desks Ltd</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Standing Desks Ltd</div>
+            <nav class="nav-menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rising-desks.html" class="active">Rising Desks</a>
+                        <ul class="dropdown-content">
+                            <li><a href="#laptop">Laptop Risers</a></li>
+                            <li><a href="#floor">Floor Standing</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="health-benefits.html">Health Benefits</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="basket.html">Basket (<span id="basket-count">0</span>)</a></li>
+                    <li><a href="mini-apps.html">Mini Apps</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Rising Desk Collection</h1>
+            <p>Discover the perfect standing desk solution for your workspace</p>
+        </div>
+    </section>
+
+    <section class="products-section" id="laptop">
+        <div class="container">
+            <h2>Laptop Risers</h2>
+            <p>Portable and adjustable solutions perfect for laptops and compact workspaces</p>
+
+            <div class="products-grid">
+                <div class="product-card floating">
+                    <img src="risingD/ris5.png" alt="Laptop Riser Pro">
+                    <h3>Laptop Riser Pro</h3>
+                    <p>Adjustable height with ergonomic design for optimal viewing angles.</p>
+                    <p class="product-price">GHC89</p>
+                    <button class="cta-button" onclick="addToBasket('Laptop Riser Pro', 89)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/ris9.jpeg" alt="Portable Desk Stand">
+                    <h3>Portable Desk Stand</h3>
+                    <p>Lightweight and foldable, perfect for remote workers on the go.</p>
+                    <p class="product-price">GHC69</p>
+                    <button class="cta-button" onclick="addToBasket('Portable Desk Stand', 69)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/ris3.jpeg" alt="Bamboo Laptop Stand">
+                    <h3>Bamboo Laptop Stand</h3>
+                    <p>Eco-friendly bamboo construction with ventilation grooves.</p>
+                    <p class="product-price">GHC55</p>
+                    <button class="cta-button" onclick="addToBasket('Bamboo Laptop Stand', 55)">Add to Basket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section" id="floor">
+        <div class="container">
+            <h2>Floor Standing Desks</h2>
+            <p>Full-size desks designed to replace traditional office furniture</p>
+
+            <div class="products-grid">
+                <div class="product-card floating">
+                    <img src="risingD/ris4.png" alt="Premium Electric Desk">
+                    <h3>Premium Electric Desk</h3>
+                    <p>Motorized height adjustment with memory presets and collision detection.</p>
+                    <p class="product-price">GHC499</p>
+                    <button class="cta-button" onclick="addToBasket('Premium Electric Desk', 499)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/ris2.jpeg" alt="Executive Standing Desk">
+                    <h3>Executive Standing Desk</h3>
+                    <p>Premium materials with dual motor system and spacious work surface.</p>
+                    <p class="product-price">GHC699</p>
+                    <button class="cta-button" onclick="addToBasket('Executive Standing Desk', 699)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/ris10.jpeg" alt="Manual Converter">
+                    <h3>Manual Converter</h3>
+                    <p>Transform any existing desk into a standing desk with manual crank system.</p>
+                    <p class="product-price">GHC199</p>
+                    <button class="cta-button" onclick="addToBasket('Manual Converter', 199)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/pro4.png" alt="Compact Electric Riser">
+                    <h3>Compact Electric Riser</h3>
+                    <p>Space-saving electric desk perfect for smaller offices and home setups.</p>
+                    <p class="product-price">GHC349</p>
+                    <button class="cta-button" onclick="addToBasket('Compact Electric Riser', 349)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/pro1.webp" alt="L-Shaped Standing Desk">
+                    <h3>L-Shaped Standing Desk</h3>
+                    <p>Corner design maximizes workspace with synchronized height adjustment.</p>
+                    <p class="product-price">GHC799</p>
+                    <button class="cta-button" onclick="addToBasket('L-Shaped Standing Desk', 799)">Add to Basket</button>
+                </div>
+
+                <div class="product-card floating">
+                    <img src="risingD/pro3.webp" alt="Budget Standing Desk">
+                    <h3>Budget Standing Desk</h3>
+                    <p>Affordable entry-level option with manual gas spring adjustment.</p>
+                    <p class="product-price">GHC159</p>
+                    <button class="cta-button" onclick="addToBasket('Budget Standing Desk', 159)">Add to Basket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Standing Desks Ltd</h3>
+                    <p>Transforming workspaces for better health and productivity since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="rising-desks.html">Products</a></li>
+                        <li><a href="health-benefits.html">Health Benefits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow us</h4>
+            <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-snapchart"></i>
+            </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Standing Desks Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

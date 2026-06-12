@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+    <title>Standing Desks Ltd - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Welcome to Standing Desks Ltd!</h2>
+            <p>Discover the health benefits of standing desks and improve your workspace today.</p>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">Standing Desks Ltd</div>
+            <nav class="nav-menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="home.html" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rising-desks.html">Rising Desks</a>
+                        <ul class="dropdown-content">
+                            <li><a href="rising-desks.html#laptop">Laptop Risers</a></li>
+                            <li><a href="rising-desks.html#floor">Floor Standing</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="health-benefits.html">Health Benefits</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="basket.html">Basket (<span id="basket-count">0</span>)</a></li>
+                    <li><a href="mini-apps.html">Mini Apps</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="slid/slid.png" alt="Modern standing desk setup">
+                <div class="slide-text">
+                    <h1>Transform Your Workspace</h1>
+                    <p>Experience the benefits of ergonomic standing desks</p>
+                </div>
+            </div>
+            <div class="slide fade">
+                <img src="slid/slid1.jpeg" alt="Standing desk in office">
+                <div class="slide-text">
+                    <h1>Special Offers Available</h1>
+                    <p>Up to 30% off selected models this month</p>
+                </div>
+            </div>
+            <div class="slide fade">
+                <img src="slid/slid2.png" alt="Adjustable desk">
+                <div class="slide-text">
+                    <h1>Health Meets Productivity</h1>
+                    <p>Join thousands improving their work life</p>
+                </div>
+            </div>
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="container">
+            <div class="search-wrapper">
+                <input type="text" id="searchBox" placeholder="Search products...">
+                <div id="searchResults"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose Standing Desks?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <img src="icon/img8.webp" alt="Health benefits">
+                    <div class="overlay-text">
+                        <h3>Improved Health</h3>
+                        <p>Reduce back pain and improve posture</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <img src="icon/img6.webp" alt="Productivity boost">
+                    <div class="overlay-text">
+                        <h3>Boost Productivity</h3>
+                        <p>Stay alert and focused throughout the day</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <img src="icon/img7.jpeg" alt="Customizable">
+                    <div class="overlay-text">
+                        <h3>Customizable Options</h3>
+                        <p>Find the perfect fit for your workspace</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="special-offers">
+        <div class="container">
+            <h2>Special Offers This Month</h2>
+            <div class="offers-grid">
+                <div class="offer-box">
+                    <h3>Premium Electric Desk</h3>
+                    <p class="price">GHC499 <span class="old-price">GHC699</span></p>
+                    <p>Save 30% on our best-selling electric standing desk</p>
+                    <button class="cta-button" onclick="addToBasket('Premium Electric Desk', 499)">Add to Basket</button>
+                </div>
+                <div class="offer-box">
+                    <h3>Laptop Riser Pro</h3>
+                    <p class="price">GHC89 <span class="old-price">GHC129</span></p>
+                    <p>Portable and adjustable for any workspace</p>
+                    <button class="cta-button" onclick="addToBasket('Laptop Riser Pro', 89)">Add to Basket</button>
+                </div>
+                <div class="offer-box">
+                    <h3>Manual Converter</h3>
+                    <p class="price">GHC199 <span class="old-price">GHC279</span></p>
+                    <p>Affordable solution for existing desks</p>
+                    <button class="cta-button" onclick="addToBasket('Manual Converter', 199)">Add to Basket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="multimedia-section">
+        <div class="container">
+            <h2>See Our Desks in Action</h2>
+            <div class="video-wrapper">
+                <video controls>
+                    <source src="icon/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Standing Desks Ltd</h3>
+                    <p>Transforming workspaces for better health and productivity since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="rising-desks.html">Products</a></li>
+                        <li><a href="health-benefits.html">Health Benefits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                   <h4>Follow us</h4>
+            <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-snapchart"></i>
+            </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Standing Desks Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

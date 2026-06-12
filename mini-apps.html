@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+    <title>Mini Apps - Standing Desks Ltd</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Standing Desks Ltd</div>
+            <nav class="nav-menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="rising-desks.html">Rising Desks</a>
+                        <ul class="dropdown-content">
+                            <li><a href="rising-desks.html#laptop">Laptop Risers</a></li>
+                            <li><a href="rising-desks.html#floor">Floor Standing</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="health-benefits.html">Health Benefits</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="basket.html">Basket (<span id="basket-count">0</span>)</a></li>
+                    <li><a href="mini-apps.html" class="active">Mini Apps</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Mini Applications</h1>
+            <p>Explore our interactive tools and features</p>
+        </div>
+    </section>
+
+    <section class="mini-apps-section">
+        <div class="container">
+            <div class="apps-grid">
+                <div class="app-card">
+                    <h3>Ergonomic Calculator</h3>
+                    <p>Calculate your ideal desk height based on your height</p>
+                    <div class="app-content">
+                        <label for="userHeight">Your Height (cm):</label>
+                        <input type="number" id="userHeight" placeholder="Enter height in cm">
+                        <button onclick="calculateDeskHeight()">Calculate</button>
+                        <div id="deskHeightResult" class="result"></div>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <h3>Standing Timer</h3>
+                    <p>Track your standing time with our countdown timer</p>
+                    <div class="app-content">
+                        <div class="timer-display" id="timerDisplay">30:00</div>
+                        <div class="timer-controls">
+                            <button onclick="startTimer()">Start</button>
+                            <button onclick="pauseTimer()">Pause</button>
+                            <button onclick="resetTimer()">Reset</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <h3>Calories Burned Calculator</h3>
+                    <p>Estimate calories burned while standing vs sitting</p>
+                    <div class="app-content">
+                        <label for="hoursStanding">Hours Standing per Day:</label>
+                        <input type="number" id="hoursStanding" placeholder="Enter hours" step="0.5">
+                        <label for="userWeight">Your Weight (kg):</label>
+                        <input type="number" id="userWeight" placeholder="Enter weight">
+                        <button onclick="calculateCalories()">Calculate</button>
+                        <div id="caloriesResult" class="result"></div>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <h3>Posture Reminder</h3>
+                    <p>Set reminders to check and adjust your posture</p>
+                    <div class="app-content">
+                        <label for="reminderInterval">Reminder Interval (minutes):</label>
+                        <input type="number" id="reminderInterval" value="30" min="5" max="120">
+                        <button onclick="startPostureReminder()">Start Reminders</button>
+                        <button onclick="stopPostureReminder()">Stop Reminders</button>
+                        <div id="reminderStatus" class="result"></div>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <h3>Desk Setup Checklist</h3>
+                    <p>Ensure your workspace is properly configured</p>
+                    <div class="app-content">
+                        <div class="checklist">
+                            <label><input type="checkbox"> Monitor at eye level</label>
+                            <label><input type="checkbox"> Arms at 90-degree angle</label>
+                            <label><input type="checkbox"> Feet flat on floor</label>
+                            <label><input type="checkbox"> Anti-fatigue mat in place</label>
+                            <label><input type="checkbox"> Proper lighting</label>
+                            <label><input type="checkbox"> Cable management organized</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-card">
+                    <h3>Product Comparison Tool</h3>
+                    <p>Compare features of different desk models</p>
+                    <div class="app-content">
+                        <select id="product1">
+                            <option value="">Select Product 1</option>
+                            <option value="Premium Electric Desk">Premium Electric Desk</option>
+                            <option value="Laptop Riser Pro">Laptop Riser Pro</option>
+                            <option value="Manual Converter">Manual Converter</option>
+                        </select>
+                        <select id="product2">
+                            <option value="">Select Product 2</option>
+                            <option value="Executive Standing Desk">Executive Standing Desk</option>
+                            <option value="Budget Standing Desk">Budget Standing Desk</option>
+                            <option value="Compact Electric Riser">Compact Electric Riser</option>
+                        </select>
+                        <button onclick="compareProducts()">Compare</button>
+                        <div id="comparisonResult" class="result"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    
+                <section class="mini-apps2">
+                    <a href="Curency Converter_PUIS23210044/index.html"> Currency Converter</a>
+                    <a href="David Dagbanja_Innovex 2025_PUIS23210044/index.html"> Innovex</a>
+                    <a href="Bus Ticketing_PUIS23210044/index.html"> Bus Ticketing</a>
+                </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Standing Desks Ltd</h3>
+                    <p>Transforming workspaces for better health and productivity since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="rising-desks.html">Products</a></li>
+                        <li><a href="health-benefits.html">Health Benefits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow us</h4>
+            <div class="icon">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-pinterest-p"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-snapchart"></i>
+            </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Standing Desks Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
